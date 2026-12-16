@@ -255,7 +255,5 @@ Cybersecurity | Application Security | Thick Client Security | VAPT
 
 ---
 
-\<p align="center">
-&#x20; \<strong>VACA – Vulnerable Application Challenge Arena\</strong>\<br>
-&#x20; \<em>Built for hands-on thick-client security learning.\</em>
-\</p>
+VACA – Vulnerable Application Challenge Arena
+Built for hands-on thick-client security learning.
