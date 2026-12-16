@@ -10,7 +10,7 @@ Explore. Analyze. Exploit. Learn.
 
 ## About VACA
 
-**VACA (Vulnerable Application Challenge Arena)** is an intentionally vulnerable desktop application developed for cybersecurity professionals, penetration testers, security researchers, students, and application security enthusiasts.
+**VACA (Vulnerable Application Challenge Arena)** VACA.exe / VACA-Vulbank.exe is an intentionally vulnerable desktop application developed for cybersecurity professionals, penetration testers, security researchers, students, and application security enthusiasts.
 
 The project provides a practical environment to understand and assess security weaknesses commonly found in **Windows thick-client applications**, including application logic, local APIs, authentication mechanisms, data storage, cryptography, binary integrity, and client-side security controls.
 
