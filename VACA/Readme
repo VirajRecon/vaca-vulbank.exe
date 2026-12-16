@@ -1,16 +1,16 @@
 # VACA – Vulnerable Application Challenge Arena
 
-\<p align="center">   \<strong>An Intentionally DAMN Vulnerable Thick-Client Executable Application for Security Testing & Research\</strong> \</p>
+An Intentionally DAMN Vulnerable Thick-Client Executable Application for Security Testing & Research
 
-\<p align="center">   \<strong>THICK CLIENT SECURITY LAB\</strong>\<br>   .NET • C/C++ • Java • Windows Desktop Security \</p>
+THICK CLIENT SECURITY LAB   .NET • C/C++ • Java • Windows Desktop Security \</p>
 
-\<p align="center">   \<em>Explore. Analyze. Exploit. Learn.\</em> \</p>
+Explore. Analyze. Exploit. Learn.
 
 ---
 
 ## About VACA
 
-**VACA (Vulnerable Application Challenge Arena)** is an intentionally vulnerable desktop application developed for cybersecurity professionals, penetration testers, security researchers, students, and application security enthusiasts.
+**VACA (Vulnerable Application Challenge Arena)** VACA.exe / VACA-Vulbank.exe is an intentionally vulnerable desktop application developed for cybersecurity professionals, penetration testers, security researchers, students, and application security enthusiasts.
 
 The project provides a practical environment to understand and assess security weaknesses commonly found in **Windows thick-client applications**, including application logic, local APIs, authentication mechanisms, data storage, cryptography, binary integrity, and client-side security controls.
 
@@ -255,7 +255,5 @@ Cybersecurity | Application Security | Thick Client Security | VAPT
 
 ---
 
-\<p align="center">
-&#x20; \<strong>VACA – Vulnerable Application Challenge Arena\</strong>\<br>
-&#x20; \<em>Built for hands-on thick-client security learning.\</em>
-\</p>
+VACA – Vulnerable Application Challenge Arena
+Built for hands-on thick-client security learning.
