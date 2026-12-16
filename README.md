@@ -2,7 +2,7 @@
 
 An Intentionally DAMN Vulnerable Thick-Client Executable Application for Security Testing & Research
 
-THICK CLIENT SECURITY LAB   .NET • C/C++ • Java • Windows Desktop Security
+THICK CLIENT SECURITY LAB   .NET Windows Desktop Security
 
 Explore. Analyze. Exploit. Learn.
 
