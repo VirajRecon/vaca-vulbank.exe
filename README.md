@@ -1,10 +1,10 @@
 # VACA – Vulnerable Application Challenge Arena
 
-\<p align="center">   \<strong>An Intentionally DAMN Vulnerable Thick-Client Executable Application for Security Testing & Research\</strong> \</p>
+An Intentionally DAMN Vulnerable Thick-Client Executable Application for Security Testing & Research
 
-\<p align="center">   \<strong>THICK CLIENT SECURITY LAB\</strong>\<br>   .NET • C/C++ • Java • Windows Desktop Security \</p>
+THICK CLIENT SECURITY LAB   .NET • C/C++ • Java • Windows Desktop Security \</p>
 
-\<p align="center">   \<em>Explore. Analyze. Exploit. Learn.\</em> \</p>
+Explore. Analyze. Exploit. Learn.
 
 ---
 
