@@ -1,0 +1,59 @@
+# VACA Educational Use License v1.1
+
+Copyright (c) 2026 Viraj Kishor Mota
+
+All rights reserved.
+
+## 1. Permission Granted
+
+Permission is hereby granted to individuals to download, access, view, and use the VACA (Vulnerable Application Challenge Arena) project solely for personal learning, educational purposes, cybersecurity research, and approach to conduct authorised security training.
+
+Users may:
+
+- Study the source code for educational purposes.
+- Run the application in an isolated laboratory environment.
+- Perform security testing against their own local instance.
+- Use the application for authorised training, demonstrations, and academic exercises.
+
+## 2. Restrictions
+
+Without prior written permission from the copyright holder, users may not:
+
+- Sell, commercially distribute, or sublicense this software.
+- Redistribute, republish, or repackage the application or its source code.
+- Publish modified or derivative versions as independent products.
+- Use the application to conduct unauthorised security testing against third-party systems.
+- Remove copyright notices or misrepresent the original authorship.
+- Use the project or its contents for malicious or unlawful activities.
+
+## 3. Ownership
+
+All rights, title, and interest in the original VACA project, including its source code, application design, documentation, and original materials, remain with the copyright holder, except for third-party components governed by their respective licenses.
+
+## 4. Security and Usage Disclaimer
+
+VACA is intentionally designed with security weaknesses for educational and authorised security testing purposes.
+
+The software is provided "AS IS", without warranties or guarantees of any kind, express or implied.
+
+The author is not responsible for damages, misuse, data loss, or consequences resulting from the use or misuse of this software.
+
+Users are responsible for ensuring that all testing is performed in controlled environments and on systems for which they have explicit authorisation.
+
+## 5. Commercial Licensing
+
+Any commercial use, commercial redistribution, sublicensing, or incorporation into commercial training products requires prior written permission from the copyright holder.
+
+## 6. Termination
+
+Any violation of these license terms automatically terminates the permissions granted under this license.
+
+## 7. Contact
+
+For commercial licensing, permissions, or other licensing enquiries, contact the copyright holder through the official project repository.
+
+---
+
+VACA – Vulnerable Application Challenge Arena
+
+Discover. Exploit. Learn. Secure.
