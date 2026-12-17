@@ -1,8 +1,8 @@
 # VACA – Vulnerable Application Challenge Arena
 
-An Intentionally DAMN Vulnerable Thick-Client Executable Application for Security Testing & Research
+An Intentionally Vulnerable Thick-Client Application for Security Testing, Research & Hands-on Learning.
 
-THICK CLIENT SECURITY LAB .NET + C C+ + Windows Desktop Security
+Windows Desktop Security | .NET | C/C++ | Thick-Client Application Security
 
 Explore. Analyze. Exploit. Learn.
 
